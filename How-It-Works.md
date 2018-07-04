@@ -1,0 +1,65 @@
+# How it Works
+
+## Plugin Configuration
+
+`Gateway Customer, Custom Attribute ID`
+
+Required to charge customer card on file when invoice is due. If this custom attribute is not set on a client the client will not be automatically charged. The field value is set when a client signs up or can be done manually for legacy clients. To create a custom attribute visit -> system/other/custom-attributes 
+
+`Stripe Secret Key`
+
+This is your Stripe API Secret Key. Make sure, you use LIVE credentials on production. https://stripe.com/docs/keys#api-keys
+
+`Stripe Public Key`
+
+Make sure, you use LIVE credentials on production.
+
+`Stripe Endpoint Secret`
+
+This plugin uses stripe webhook signatures to validate payloads. https://stripe.com/docs/webhooks/signatures
+
+**Note: Thes following are displayed at the top of every signup step.** 
+
+`Logo URL`
+
+Displayed above form.
+
+`Form Title`
+
+Displayed below logo before form description
+
+`Form Description`
+
+Displayed below logo before the form. (Can contain HTML)
+
+**Completion text is only shown after signup has been successfully completed.**
+
+`Completion Text`
+
+Text shown upon signup completion. (Text Only) - Defaults To: Thank you for signing up! You will receive an invitation to access your account upon approval.
+
+`Use Country Select`
+
+Set to 'TRUE' to display country selection dropdown on account signup step. If not set, client country will be taken from default organization and the dropdown select will be hidden.
+
+
+
+## Plugin Features
+
+### Step 1 - Account Details
+
+The first step in the signup process is an account form. This requests the customer to fill in First Name, Last Name, Email, Phone Number, Street Address, City, ZIP, Country and State/Province. (Currently States/province is only supported for United States and Canada, if another country is selected the States/province field is hidden).
+
+The email is used also for the client username.
+
+A contact for the client is created also using the Email and Phone number, and the name of the contact is the first and last name combined.
+
+### Step 2 - Select Service Plan
+
+The second step is a list of service plans and periods, only one can be selected.
+
+### Step 3 - Provide payment information
+
+The last step shows a summary of their data, and the titles of the summaries can be used to go back and edit that data. There is also a field to enter Credit Card information, this will be stored on the payment gateway for future payments but does not charge them initially.
+
+
