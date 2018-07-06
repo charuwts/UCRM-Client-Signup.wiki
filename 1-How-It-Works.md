@@ -54,7 +54,7 @@ A contact for the client is created also using the Email and Phone number, and t
 
 ### Step 2 - Select Service Plan
 
-The second step is a list of service plans and periods, only one can be selected.
+The second step is a list of service plans and periods, only one can be selected. This is pulled from your enabled services plans.
 
 ![Client Signup Services](https://s3.amazonaws.com/shared-charuwts/images/client_signup_services.png)
 
