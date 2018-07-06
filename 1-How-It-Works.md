@@ -1,5 +1,3 @@
-# How it Works
-
 ## Plugin Configuration
 
 ![Client Signup Config](https://s3.amazonaws.com/shared-charuwts/images/client_signup_config.png)

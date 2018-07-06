@@ -1,5 +1,3 @@
-# Behind the scenes Processing
-
 ## How the plugin handles payments
 
 Set execution period to process payments automatically. There are three conditions for a payment to take place; 
