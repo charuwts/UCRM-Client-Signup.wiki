@@ -64,6 +64,6 @@ The second step is a list of service plans and periods, only one can be selected
 
 The last step shows a summary of their data, and the titles of the summaries can be used to go back and edit that data. There is also a field to enter Credit Card information, this will be stored on the payment gateway for future payments but does not charge them initially.
 
-![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_payment.png)
+
 
 ![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_complete.png)
