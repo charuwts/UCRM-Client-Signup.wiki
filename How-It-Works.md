@@ -46,27 +46,26 @@ Text shown upon signup completion. (Text Only) - Defaults To: Thank you for sign
 
 ### Step 1 - Account Details
 
-![Client Signup User](https://s3.amazonaws.com/shared-charuwts/images/client_signup_user.png)
-
-The first step in the signup process is an account form. This requests the customer to fill in First Name, Last Name, Email, Phone Number, Street Address, City, ZIP, Country and State/Province. (Currently States/province is only supported for United States and Canada, if another country is selected the States/province field is hidden).
+The first step in the signup process is an account form. This requests the customer to fill in First Name, Last Name, Email, Phone Number, Street Address, City, ZIP. Country will use default organization settings.
 
 The email is used also for the client username.
 
 A contact for the client is created also using the Email and Phone number, and the name of the contact is the first and last name combined.
 
-### Step 2 - Select Service Plan
+![Client Signup User](https://s3.amazonaws.com/shared-charuwts/images/client_signup_user.png)
 
-![Client Signup Services](https://s3.amazonaws.com/shared-charuwts/images/client_signup_services.png)
+### Step 2 - Select Service Plan
 
 The second step is a list of service plans and periods, only one can be selected.
 
-![Client Signup Service Selected](https://s3.amazonaws.com/shared-charuwts/images/client_signup_services_selected.png)
+![Client Signup Services](https://s3.amazonaws.com/shared-charuwts/images/client_signup_services.png)
+
+![Client Signup Service Selected](https://s3.amazonaws.com/shared-charuwts/images/client_signup_service_selected.png)
 
 ### Step 3 - Provide payment information
 
-![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_payment.png)
-
 The last step shows a summary of their data, and the titles of the summaries can be used to go back and edit that data. There is also a field to enter Credit Card information, this will be stored on the payment gateway for future payments but does not charge them initially.
 
+![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_payment.png)
 
 ![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_complete.png)
