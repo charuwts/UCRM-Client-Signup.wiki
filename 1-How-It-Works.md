@@ -2,6 +2,10 @@
 
 ![Client Signup Config](https://s3.amazonaws.com/shared-charuwts/images/client_signup_config.png)
 
+`execution period`
+
+Recommended to be set at 12 hours. "Excecuting" the plugin checks for unpaid invoices and charges the client. See [Processing](https://github.com/charuwts/UCRM-Client-Signup/wiki/2-Processing) for more information.
+
 `Gateway Customer, Custom Attribute ID`
 
 Required to charge customer card on file when invoice is due. If this custom attribute is not set on a client the client will not be automatically charged. The field value is set when a client signs up or can be done manually for legacy clients. To create a custom attribute visit -> system/other/custom-attributes 
@@ -48,13 +52,13 @@ The first step in the signup process is an account form. This requests the custo
 
 The email is used also for the client username.
 
-A contact for the client is created also using the Email and Phone number, and the name of the contact is the first and last name combined.
+A contact for the client is created also using the Email and Phone number, and the name of the contact is the first and last name combined. By default this contact is set to be billing and general contact.
 
 ![Client Signup User](https://s3.amazonaws.com/shared-charuwts/images/client_signup_user.png)
 
 ### Step 2 - Select Service Plan
 
-The second step is a list of service plans and periods, only one can be selected. This is pulled from your enabled services plans.
+The second step is a list of service plans and periods, only one can be selected.
 
 ![Client Signup Services](https://s3.amazonaws.com/shared-charuwts/images/client_signup_services.png)
 
@@ -64,6 +68,6 @@ The second step is a list of service plans and periods, only one can be selected
 
 The last step shows a summary of their data, and the titles of the summaries can be used to go back and edit that data. There is also a field to enter Credit Card information, this will be stored on the payment gateway for future payments but does not charge them initially.
 
-![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_payment-2.png)
+![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_payment.png)
 
 ![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_complete.png)
