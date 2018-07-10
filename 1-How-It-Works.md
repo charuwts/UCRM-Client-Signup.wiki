@@ -2,9 +2,9 @@
 
 ![Client Signup Config](https://s3.amazonaws.com/shared-charuwts/images/client_signup_config.png)
 
-`execution period`
+`Execution Period`
 
-Recommended to be set at 12 hours. "Excecuting" the plugin checks for unpaid invoices and charges the client. See [Processing](https://github.com/charuwts/UCRM-Client-Signup/wiki/2-Processing) for more information.
+Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invoices and charges the client. See [Processing](https://github.com/charuwts/UCRM-Client-Signup/wiki/2-Processing) for more information.
 
 `Gateway Customer, Custom Attribute ID`
 
