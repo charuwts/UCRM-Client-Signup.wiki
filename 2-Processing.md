@@ -18,6 +18,6 @@ If the plugin executes smoothly then the logs will show date and time to execute
 [2018-07-10T23:27:04+00:00][log] - [/Executed Successfully] 
 ```
 
-If there are any errors in the processing then they will display in the plugin logs. Be sure to take note of these and submit them with support requests if applicable. 
+If there are any errors in processing or form submission then they will display in the plugin logs. Be sure to take note of these and submit them with support requests if applicable. 
 
 Plugin logs reset on each execution. 
