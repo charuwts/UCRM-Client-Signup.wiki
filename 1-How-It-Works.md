@@ -12,7 +12,9 @@ Required to charge customer card on file when invoice is due. If this custom att
 
 `Stripe Secret Key`
 
-This is your Stripe API Secret Key. Make sure, you use LIVE credentials on production. https://stripe.com/docs/keys#api-keys
+This is your Stripe API Secret Key. Make sure, you use LIVE credentials on production. https://stripe.com/docs/keys#api-keys 
+
+Also Note: These currencies supported by UCRM are not supported by Stripe [VEF, GHC, TVD, LVL, TRL, LTL, CUP, GGP, IMP, JEP, SYP, IRR, OMR, BYN, KPW, ZWD]
 
 `Stripe Public Key`
 
@@ -22,7 +24,7 @@ Make sure, you use LIVE credentials on production.
 
 This plugin uses stripe webhook signatures to validate payloads. https://stripe.com/docs/webhooks/signatures
 
-**Note: Thes following are displayed at the top of every signup step.** 
+**Note: The following are displayed at the top of every signup step.** 
 
 `Logo URL`
 
