@@ -1,1 +1,1 @@
-![Charuwts, LLC Logo](https://s3.amazonaws.com/charuwts.com/images/charuwts-logo.png)(https://www.charuwts.com/plugins)
+[![Charuwts, LLC Logo](https://s3.amazonaws.com/charuwts.com/images/charuwts-logo.png)](https://www.charuwts.com/plugins)
