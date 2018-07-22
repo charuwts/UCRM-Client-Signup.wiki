@@ -73,3 +73,5 @@ The last step shows a summary of their data, and the titles of the summaries can
 ![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_payment.png)
 
 ![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_complete.png)
+
+[Continue to Processing](https://github.com/charuwts/UCRM-Client-Signup/wiki/2-Processing)
