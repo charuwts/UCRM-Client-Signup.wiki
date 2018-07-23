@@ -10,7 +10,7 @@ You may optionally select an Execution Period to enable the plugin to check for 
 
 The plug-in generates a service via the API so it will be set as "Prepared".
 
-"Active from" and "Invoicing From" are set to one month after signupdate. You will need to edit the service and change these dates to accurately begin whenever you want the client to start getting invoices. 
+"Active from" and "Invoicing From" are set to one month after the signup date. You will need to edit the service and change these dates to accurately begin whenever you want the client to start getting invoices. 
 
 You will also still need to send the invitation to a client manually if you want them to have access to the client area.
 
