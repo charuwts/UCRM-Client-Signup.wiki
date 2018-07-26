@@ -4,7 +4,7 @@
 
 `Execution Period`
 
-Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invoices and charges the client. See [Processing](https://github.com/charuwts/UCRM-Client-Signup/wiki/2-Processing) for more information.
+Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invoices and charges the client. See Charuwts, LLC [Privacy Policy](https://www.charuwts.com/privacy-policy) and [Terms and Conditions](https://www.charuwts.com/terms-and-conditions) for more info.
 
 `Plugin Subscription ID`
 
