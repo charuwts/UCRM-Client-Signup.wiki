@@ -10,6 +10,8 @@ You must create a custom attribute by going to **system/other/custom-attributes*
 
 You may optionally select an Execution Period to enable the plug-in to check for unpaid invoices. If an invoice is due and unpaid and the `Gateway Customer, Custom Attribute ID` attribute is set on the client then it will automatically charge the client.
 
+See [Auto Invoice Payments Setup](https://github.com/charuwts/UCRM-Client-Signup/wiki/Auto-Invoice-Payments-Setup) for more information on how to work with the `Gateway Customer, Custom Attribute ID`
+
 ### Management
 
 The plug-in generates a service via the API so it will be set as "Prepared".
