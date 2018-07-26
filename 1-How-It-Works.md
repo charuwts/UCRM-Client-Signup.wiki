@@ -8,7 +8,7 @@ Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invo
 
 `Plugin Subscription ID`
 
-This is provided in your order confirmation from Charuwts, LLC. The card you provided will be charged based on plugin usage. See: https://github.com/charuwts/UCRM-Client-Signup/wiki/0-Setup for more details.
+This is provided in your order confirmation from Charuwts, LLC. The card you provided will be charged based on plugin usage.
 
 `Plugin Unique Key`
 
