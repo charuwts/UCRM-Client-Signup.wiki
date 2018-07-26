@@ -6,6 +6,18 @@
 
 Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invoices and charges the client. See [Processing](https://github.com/charuwts/UCRM-Client-Signup/wiki/2-Processing) for more information.
 
+`Plugin Subscription ID`
+
+This is provided in your order confirmation from Charuwts, LLC. The card you provided will be charged based on plugin usage. See: https://github.com/charuwts/UCRM-Client-Signup/wiki/0-Setup for more details.
+
+`Plugin Unique Key`
+
+This is provided in your order confirmation from Charuwts, LLC.
+
+`Plugin Domain`
+
+Enter as you provided it at purchase. This is also listed in your order confirmation email.
+
 `Gateway Customer, Custom Attribute ID`
 
 Required to charge customer card on file when invoice is due. If this custom attribute is not set on a client the client will not be automatically charged. The field value is set when a client signs up or can be done manually for legacy clients. To create a custom attribute visit -> system/other/custom-attributes 
