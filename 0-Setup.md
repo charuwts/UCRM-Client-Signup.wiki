@@ -2,7 +2,7 @@
 
 Once the plug-in is installed, you must add your payment gateway information to enable the plug-in. Currently Stripe is the only option which requires a Secret Key, a Public Key, and an Endpoint Secret.
 
-You must set your **Subscription ID** provided in your order confirmation. This subscription will be notified of signups and invoice payments. Only the subscription ID, Client ID's, Service ID's and Invoice ID's are sent for verifying usage, no other order or client information is collected. Our server is pinged with the Subscription ID and it increments your usage counter for signups or invoice payments, that's it. Your **Subscription ID** is private, do not share it with anyone except Charuwts, LLC via our [contact form](https://www.charuwts.com/contact). _Your data is still secure with you, these ID's do not give Charuwts, LLC access to any of your data, they are stored so that in the event you want to verify usage amounts we have data you can compare against._
+You must set your **Subscription ID** provided in your order confirmation. This subscription will be notified of signups and invoice payments. See Charuwts, LLC [Privacy Policy](https://www.charuwts.com/privacy-policy) and [Terms and Conditions](https://www.charuwts.com/terms-and-conditions) for more info.
 
 You will also enter a Plugin Unique Key with the domain you provided upon purchase. Both will be listed in your order confirmation.
 
