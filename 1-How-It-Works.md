@@ -1,6 +1,6 @@
 ## Plugin Configuration
 
-![Client Signup Config](https://s3.amazonaws.com/shared-charuwts/images/client_signup_config.png)
+![Client Signup Config](https://s3.amazonaws.com/shared-charuwts/images/UCRM_Client_Signup_Plugin_config_full.png)
 
 `Execution Period`
 
