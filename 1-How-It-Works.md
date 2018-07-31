@@ -1,7 +1,5 @@
 ## Plugin Configuration
 
-![Client Signup Config](https://s3.amazonaws.com/shared-charuwts/images/UCRM_Client_Signup_Plugin_config_full.png)
-
 `Execution Period`
 
 Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invoices and charges the client. See Charuwts, LLC [Privacy Policy](https://www.charuwts.com/privacy-policy) and [Terms and Conditions](https://www.charuwts.com/terms-and-conditions) for more info.
@@ -31,10 +29,6 @@ Also Note: These currencies supported by UCRM are not supported by Stripe [VEF, 
 `Stripe Public Key`
 
 Make sure, you use LIVE credentials on production.
-
-`Stripe Endpoint Secret`
-
-This plugin uses stripe webhook signatures to validate payloads. https://stripe.com/docs/webhooks/signatures
 
 **Note: The following are displayed at the top of every signup step.** 
 
