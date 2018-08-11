@@ -8,6 +8,8 @@ Set execution period to process payments automatically. There are three conditio
 
 If all three of these conditions are met when the plugin is executed it will charge the customer via the saved card info on the payment gateway and notify UCRM of the payment if successful.
 
+_CAUTION: Because this charges a customer based on UCRM invoices, if you have existing Stripe subscriptions setup in UCRM there is the possibility in some cases that a client could be double charged, only use this feature if no other subscriptions are active._
+
 ### Logs
 
 If the plugin executes smoothly then the logs will show date and time to execute. 
