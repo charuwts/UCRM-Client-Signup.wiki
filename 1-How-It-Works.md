@@ -2,19 +2,7 @@
 
 `Execution Period`
 
-Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invoices and charges the client. See Charuwts, LLC [Privacy Policy](https://www.charuwts.com/privacy-policy) and [Terms and Conditions](https://www.charuwts.com/terms-and-conditions) for more info.
-
-`Plugin Subscription ID`
-
-This is provided in your order confirmation from Charuwts, LLC. The card you provided will be charged based on plugin usage.
-
-`Plugin Unique Key`
-
-This is provided in your order confirmation from Charuwts, LLC.
-
-`Plugin Domain`
-
-Enter as you provided it at purchase. This is also listed in your order confirmation email.
+Recommended to be set at 12 hours. "Executing" the plugin checks for unpaid invoices and charges the client.
 
 `Gateway Customer, Custom Attribute ID`
 
@@ -56,7 +44,7 @@ Text shown upon signup completion. (Text Only) - Defaults To: Thank you for sign
 
 ### Step 1 - Account Details
 
-The first step in the signup process is an account form. This requests the customer to fill in First Name, Last Name, Email, Phone Number, Street Address, City, ZIP. Country will use default organization settings.
+The first step in the signup process is an account form. This requests the customer to fill in First Name, Last Name, Email, Phone Number, Street Address, City, Postal Code, Country and State/Province
 
 The email is used also for the client username.
 
@@ -74,7 +62,7 @@ The second step is a list of service plans and periods, only one can be selected
 
 ### Step 3 - Provide payment information
 
-The last step shows a summary of their data, and the titles of the summaries can be used to go back and edit that data. There is also a field to enter Credit Card information, this will be stored on the payment gateway for future payments but does not charge them initially.
+The last step shows a summary of their data, and the titles of the summaries can be used to go back and edit that data. There is also a field to enter Credit Card information, this will be stored on the payment gateway for future payments but does not charge them initially. Collecting payment information is optional and can be turned off in the config.
 
 ![Client Signup Payment](https://s3.amazonaws.com/shared-charuwts/images/client_signup_payment.png)
 
