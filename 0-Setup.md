@@ -2,7 +2,7 @@
 
 Once the plug-in is installed, you have the option to add your payment gateway information, you should check "no" to collect payment information if you will not be utilizing the gateway feature. Currently Stripe is the only option which requires a Secret Key, a Public Key.
 
-You must create a custom attribute by going to **system/other/custom-attributes** and then provide the attribute ID to the plug-in settings in the field `Gateway Customer, Custom Attribute ID`
+You must create a custom attribute by going to **system/other/custom-attributes** and then provide the attribute ID to the plug-in settings in the field `Gateway Customer, Custom Attribute ID` The ID is a number and [more details can be found on setting up Auto Invoice Payments.](https://github.com/charuwts/UCRM-Client-Signup/wiki/Auto-Invoice-Payments-Setup)
 
 In some rare cases, the Public Plugin URL provided by UCRM is not accurate. So there is a field for `Public Plugin URL`, copy the full public URL https:example.com:80/_plugins/ucrm-client-signup-plugin/public.php into the field, replacing example.com with your domain and 80 with the port you're using. If this does not work, try without the port included.
 
